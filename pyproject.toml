@@ -6,7 +6,7 @@ authors = [
     { name = "Tobias Raabe", email = "raabe@posteo.de" }
 ]
 dependencies = [
-    "pytask>=0.6.0,<0.7",
+    "pytask>=0.6.0,<0.8",
     "pytask-parallel>=0.5.5,<0.6",
     "s3fs>=2026.9.0,<2026.10",
 ]
