@@ -54,7 +54,3 @@ lint.pydocstyle.convention = "numpy"
 
 [tool.ty]
 terminal.error-on-warning = true
-
-[tool.pytask]
-
-ini_options = {}
