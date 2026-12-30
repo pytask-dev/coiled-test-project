@@ -29,7 +29,7 @@ requires = ["hatchling>=1.33.0,<1.34"]
 build-backend = "hatchling.build"
 
 [dependency-groups]
-typing = ["ty>=0.0.99,<0.1"]
+typing = ["ty>=0.0.99,<1.6"]
 
 [tool.ty.terminal]
 error-on-warning = true
