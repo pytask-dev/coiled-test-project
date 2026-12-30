@@ -18,7 +18,7 @@ coiled = [
     "coiled>=1.135.6,<1.136",
 ]
 dask = [
-    "dask[distributed]>=2026.8.0,<2026.9",
+    "dask[distributed]>=2026.8.0,<2026.12",
 ]
 test = [
     "pytest>=9.2.0,<9.3",
