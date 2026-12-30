@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -494,7 +494,7 @@ wheels = [
 
 [[package]]
 name = "coiled"
-version = "1.135.6"
+version = "1.135.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -522,9 +522,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "wheel" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3f/06/58dedbb5f76531088825ec9c50b79a780b46ee68b11286e5490263f586e2/coiled-1.135.6.tar.gz", hash = "sha256:c270f4c1ad0f54e8ae4bd2df16d59c7ce4a350c9e6cb2e3ce6573b3f73e81ac8", size = 262812, upload-time = "2026-10-09T22:17:53.782Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8a/1c/d443c3570cc5f9975cea3aaca484be35ad770a9c81cb8404c78f2238b0d3/coiled-1.135.7.tar.gz", hash = "sha256:c022d8dd9b26499d3da1fe20032aaa049d13e7f7f014463d7802212399a89498", size = 262870, upload-time = "2026-11-25T19:16:07.765Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c1/45/0b18ffce7e974593b02d3f58a4dc7d556e355ad3cccae280b7fa181eb564/coiled-1.135.6-py3-none-any.whl", hash = "sha256:92bc0321e037f0e485f5d3fa7f473890c30a39c9b76936345d14129023c41e0a", size = 306853, upload-time = "2026-10-09T22:17:52.138Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/9a/54038b5f560530f663573f46c214e3d159fe7f1c2475c8680c8bae64883d/coiled-1.135.7-py3-none-any.whl", hash = "sha256:d4990ccd3f37a6cf515415f4673b9870fbb2009cdccb37e5281531ec15da239f", size = 306920, upload-time = "2026-11-25T19:16:03.508Z" },
 ]
 
 [[package]]
