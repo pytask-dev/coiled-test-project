@@ -12,11 +12,13 @@ repos:
     -   id: check-merge-conflict
     -   id: check-vcs-permalinks
     -   id: check-yaml
+    -   id: debug-statements
     -   id: end-of-file-fixer
     -   id: fix-byte-order-marker
     -   id: mixed-line-ending
     -   id: no-commit-to-branch
         args: [--branch, main]
+    -   id: trailing-whitespace
 -   repo: https://github.com/pre-commit/pygrep-hooks
     rev: 3a6eb0fadf60b3cccfd80bad9dbb6fae7e47b316  # frozen: v1.10.0
     hooks:
@@ -29,12 +31,8 @@ repos:
 -   repo: https://github.com/astral-sh/ruff-pre-commit
     rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
     hooks:
-      - id: ruff
+      - id: ruff-check
       - id: ruff-format
--   repo: https://github.com/dosisod/refurb
-    rev: 0dbb127465ca9398b6c89c32a7fd86d78ca755c4  # frozen: v2.3.1
-    hooks:
-    -   id: refurb
 -   repo: https://github.com/executablebooks/mdformat
     rev: 2d496dbc18e31b83a1596685347ffe0b6041daf0  # frozen: 1.0.0
     hooks:
@@ -55,10 +53,10 @@ repos:
 #             mdformat-black,
 #         ]
 #         args: [--wrap, "88"]
-- repo: https://github.com/codespell-project/codespell
-  rev: 57b21406f092110c18776e39b0bda50d37c945c8  # frozen: v2.4.3
-  hooks:
-    -   id: codespell
+-   repo: https://github.com/crate-ci/typos
+    rev: 8b391c196c2711a727fc315f8746b2257df46920  # frozen: v1.53.0
+    hooks:
+    -   id: typos
 # -   repo: https://github.com/pre-commit/mirrors-mypy
 #     rev: 'v1.9.0'
 #     hooks:
