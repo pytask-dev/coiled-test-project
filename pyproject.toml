@@ -1,62 +1,56 @@
+[build-system]
+build-backend = "hatchling.build"
+requires = [ "hatchling>=1.33,<1.34" ]
+
 [project]
 name = "project"
 version = "0.1.0"
 description = "A project to test coiled."
-authors = [
-    { name = "Tobias Raabe", email = "raabe@posteo.de" }
+readme = "README.md"
+authors = [ { name = "Tobias Raabe", email = "raabe@posteo.de" } ]
+requires-python = ">=3.11"
+classifiers = [
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
 ]
 dependencies = [
-    "pytask>=0.6.0,<0.8",
-    "pytask-parallel>=0.5.5,<0.6",
-    "s3fs>=2026.9.0,<2026.10",
+  "pytask>=0.6,<0.8",
+  "pytask-parallel>=0.5.5,<0.6",
+  "s3fs>=2026.9,<2026.10",
 ]
-readme = "README.md"
-requires-python = ">=3.11"
-
-[project.optional-dependencies]
-coiled = [
-    "coiled>=1.135.6,<1.136",
+optional-dependencies.coiled = [
+  "coiled>=1.135.6,<1.136",
 ]
-dask = [
-    "dask[distributed]>=2026.8.0,<2026.12",
+optional-dependencies.dask = [
+  "dask[distributed]>=2026.8,<2026.12",
 ]
-test = [
-    "pytest>=9.2.0,<9.3",
+optional-dependencies.test = [
+  "pytest>=9.2,<9.3",
 ]
-
-[build-system]
-requires = ["hatchling>=1.33.0,<1.34"]
-build-backend = "hatchling.build"
 
 [dependency-groups]
-typing = ["ty>=0.0.99,<1.6"]
-
-[tool.ty.terminal]
-error-on-warning = true
+typing = [ "ty>=0.0.99,<1.6" ]
 
 [tool.ruff]
 target-version = "py311"
 fix = true
 unsafe-fixes = true
-
-[tool.ruff.lint]
-extend-ignore = [
-    "ANN401",  # flake8-annotate typing.Any
-    "CPY001",  # Copyright notices are not required.
-    "COM812",  # Comply with ruff-format.
-    "ISC001",  # Comply with ruff-format.
-    "D",
+lint.select = [ "ALL" ]
+lint.extend-ignore = [
+  "ANN401", # flake8-annotate typing.Any
+  "COM812", # Comply with ruff-format.
+  "CPY001", # Copyright notices are not required.
+  "D",
+  "ISC001", # Comply with ruff-format.
 ]
-select = ["ALL"]
+lint.per-file-ignores."src/*" = [ "S101" ]
+lint.per-file-ignores."tests/*" = [ "ANN", "D", "PLR2004", "S101" ]
+lint.isort.force-single-line = true
+lint.pydocstyle.convention = "numpy"
 
-[tool.ruff.lint.per-file-ignores]
-"src/*" = ["S101"]
-"tests/*" = ["D", "ANN", "PLR2004", "S101"]
-
-[tool.ruff.lint.isort]
-force-single-line = true
-
-[tool.ruff.lint.pydocstyle]
-convention = "numpy"
-
-[tool.pytask.ini_options]
+[tool.ty]
+terminal.error-on-warning = true
